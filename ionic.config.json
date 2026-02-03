@@ -1,0 +1,7 @@
+{
+    "name": "f1-hub",
+    "integrations": {
+        "capacitor": {}
+    },
+    "type": "react-vite"
+}
