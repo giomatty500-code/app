@@ -1,0 +1,17 @@
+{
+  "name": "F1 Hub 2026",
+  "short_name": "F1 Hub",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#15151E",
+  "theme_color": "#E10600",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "assets/icon/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "scope": "./"
+}

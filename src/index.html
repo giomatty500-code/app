@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="it" dir="ltr">
+
+<head>
+  <meta charset="UTF-8" />
+  <title>F1 Hub - Formula 1 Dashboard</title>
+  <meta name="description" content="Il tuo hub per seguire la Formula 1: classifica piloti, calendario gare e team" />
+  <meta name="viewport"
+    content="viewport-fit=cover, width=device-width, initial-scale=1.0, minimum-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta name="msapplication-tap-highlight" content="no" />
+  <meta name="theme-color" content="#E10600" />
+
+  <link rel="icon" type="image/x-icon" href="./assets/icon/favicon.ico" />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="header-content">
+      <div class="logo">
+        <div class="logo-icon">F1</div>
+        <div class="logo-text">F1 <span>Hub</span></div>
+      </div>
+
+      <nav class="nav-tabs">
+        <button class="nav-tab active" data-section="dashboard">
+          <span>🏠 Dashboard</span>
+        </button>
+        <button class="nav-tab" data-section="drivers">
+          <span>🏎️ Piloti</span>
+        </button>
+        <button class="nav-tab" data-section="calendar">
+          <span>📅 Calendario</span>
+        </button>
+        <button class="nav-tab" data-section="teams">
+          <span>🏁 Team</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="main-content">
+
+    <!-- Dashboard Section -->
+    <section id="dashboard" class="section active">
+      <div class="hero-banner">
+        <div class="hero-content">
+          <h1 class="hero-title">Formula 1 2026</h1>
+          <p class="hero-subtitle">Segui la stagione più emozionante del motorsport mondiale</p>
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-value">24</div>
+              <div class="stat-label">Gran Premi</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">10</div>
+              <div class="stat-label">Team</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-value">20</div>
+              <div class="stat-label">Piloti</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <span class="stat-card-title">Leader Campionato</span>
+            <div class="stat-card-icon">👑</div>
+          </div>
+          <div class="stat-card-value">Max Verstappen</div>
+          <div class="stat-card-change">+45 punti dal 2°</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <span class="stat-card-title">Prossima Gara</span>
+            <div class="stat-card-icon">🏁</div>
+          </div>
+          <div class="stat-card-value">Monaco GP</div>
+          <div class="stat-card-change">25 Maggio 2026</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <span class="stat-card-title">Gare Completate</span>
+            <div class="stat-card-icon">✅</div>
+          </div>
+          <div class="stat-card-value">6 / 24</div>
+          <div class="stat-card-change">25% completato</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-card-header">
+            <span class="stat-card-title">Team Leader</span>
+            <div class="stat-card-icon">🏆</div>
+          </div>
+          <div class="stat-card-value">Red Bull Racing</div>
+          <div class="stat-card-change">+52 punti</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Drivers Section -->
+    <section id="drivers" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Classifica Piloti</h2>
+        <p class="section-subtitle">Campionato Mondiale Formula 1 2026</p>
+      </div>
+      <div id="drivers-grid" class="drivers-grid">
+        <!-- Populated by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Calendar Section -->
+    <section id="calendar" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Calendario 2026</h2>
+        <p class="section-subtitle">Tutte le gare della stagione</p>
+      </div>
+      <div id="calendar-list" class="calendar-list">
+        <!-- Populated by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Teams Section -->
+    <section id="teams" class="section">
+      <div class="section-header">
+        <h2 class="section-title">Classifica Costruttori</h2>
+        <p class="section-subtitle">Le 10 scuderie del campionato</p>
+      </div>
+      <div id="teams-grid" class="teams-grid">
+        <!-- Populated by JavaScript -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>🏎️ F1 Hub - Dati di esempio per dimostrazione</p>
+    <p>Formula 1® è un marchio registrato di Formula One Licensing BV</p>
+  </footer>
+
+  <script src="./js/app.js" type="module"></script>
+</body>
+
+</html>

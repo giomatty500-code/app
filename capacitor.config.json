@@ -1,0 +1,16 @@
+{
+  "appId": "com.f1hub.app",
+  "appName": "F1 Hub",
+  "webDir": "dist",
+  "plugins": {
+    "SplashScreen": {
+      "launchAutoHide": false,
+      "backgroundColor": "#15151E",
+      "showSpinner": true,
+      "spinnerColor": "#E10600"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
